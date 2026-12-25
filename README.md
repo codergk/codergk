@@ -4,7 +4,7 @@
 
 **From concept to code, I build web experiences that work!**
 
-I'm a Senior Full-Stack Software Engineer with **15+ years of professional experience**, specializing in building scalable SaaS platforms, business management systems, web applications, and API-driven solutions.
+I'm a Senior Full-Stack Software Engineer with **10+ years of professional experience**, specializing in building scalable SaaS platforms, business management systems, web applications, and API-driven solutions.
 
 I work across the entire software development lifecycle — from architecture and development to server configuration, deployment, and production maintenance.
 
@@ -116,7 +116,7 @@ Upgrading, refactoring, and maintaining applications built with PHP, Yii, Larave
   <img src="https://img.shields.io/badge/Job%20Success-100%25-0D6EFD?style=flat-square" alt="Job Success"/>
 </p>
 
-- 15+ years of professional software engineering experience.
+- 10+ years of professional software engineering experience.
 - 30,000+ hours of work on Upwork.
 - Top Rated Plus freelancer.
 - 100% Job Success Score.
