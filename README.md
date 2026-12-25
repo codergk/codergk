@@ -121,7 +121,6 @@ Upgrading, refactoring, and maintaining applications built with PHP, Yii, Larave
 - Top Rated Plus freelancer.
 - 100% Job Success Score.
 - 5.0/5.0 rating with 26 reviews.
-- Approximately $600K in historical Upwork earnings.
 
 ---
 
