@@ -110,7 +110,7 @@ Upgrading, refactoring, and maintaining applications built with PHP, Yii, Larave
 ## 📊 Professional Experience
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Experience-15%2B%20Years-0D6EFD?style=flat-square" alt="Experience"/>
+  <img src="https://img.shields.io/badge/Experience-10%2B%20Years-0D6EFD?style=flat-square" alt="Experience"/>
   <img src="https://img.shields.io/badge/Upwork-Top%20Rated%20Plus-0D6EFD?style=flat-square" alt="Upwork status"/>
   <img src="https://img.shields.io/badge/Upwork-30K%2B%20Hours-0D6EFD?style=flat-square" alt="Upwork hours"/>
   <img src="https://img.shields.io/badge/Job%20Success-100%25-0D6EFD?style=flat-square" alt="Job Success"/>
