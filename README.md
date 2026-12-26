@@ -2,8 +2,6 @@
 
 ### Senior Full-Stack Software Engineer | SaaS Development | Backend & Frontend Engineering | API Integration | Linux & DevOps
 
-**From concept to code, I build web experiences that work!**
-
 I'm a Senior Full-Stack Software Engineer with **10+ years of professional experience**, specializing in building scalable SaaS platforms, business management systems, web applications, and API-driven solutions.
 
 I work across the entire software development lifecycle — from architecture and development to server configuration, deployment, and production maintenance.
