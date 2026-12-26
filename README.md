@@ -1,6 +1,6 @@
-# Ghislain KPOMASSE - Software Engineer | SaaS, Node, Vue, PHP & APIs
+# Ghislain KPOMASSE – Senior Full-Stack Engineer & SaaS Developer
 
-### Senior Full-Stack Engineer | SaaS Architect | Backend & Frontend Engineering
+### Senior Full-Stack Software Engineer | SaaS Development | Backend & Frontend Engineering | API Integration | Linux & DevOps
 
 **From concept to code, I build web experiences that work!**
 
