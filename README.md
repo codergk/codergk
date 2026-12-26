@@ -7,18 +7,10 @@ I'm **Ghislain KPOMASSE**, a Senior Full-Stack Software Engineer with **10+ year
 I work across the entire software development lifecycle — from architecture and development to server configuration, deployment, and production maintenance.
 
 <p align="left">
-  <a href="https://ghislainkpomasse.com/">
-    <img src="https://img.shields.io/badge/Website-0D6EFD?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
-  </a>
-  <a href="https://www.upwork.com/freelancers/gkpomasse">
-    <img src="https://img.shields.io/badge/Upwork-0D6EFD?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/>
-  </a>
-  <a href="https://comeup.com/fr/@gkpomasse">
-    <img src="https://img.shields.io/badge/ComeUp-0D6EFD?style=for-the-badge&logo=freelancer&logoColor=white" alt="ComeUp"/>
-  </a>
-  <a href="mailto:info@ghislainkpomasse.com">
-    <img src="https://img.shields.io/badge/Email-0D6EFD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  [![Website](https://img.shields.io/badge/WEBSITE-0D6EFD?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ghislainkpomasse.com/)&nbsp;
+  [![Upwork](https://img.shields.io/badge/UPWORK-0D6EFD?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/gkpomasse)&nbsp;
+  [![ComeUp](https://img.shields.io/badge/COMEUP-0D6EFD?style=for-the-badge)](https://comeup.com/fr/@gkpomasse)&nbsp;
+  [![Email](https://img.shields.io/badge/EMAIL-0D6EFD?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@ghislainkpomasse.com)
 </p>
 
 ---
