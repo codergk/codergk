@@ -20,7 +20,10 @@ I work across the entire software development lifecycle — from architecture an
     <img src="https://img.shields.io/badge/EMAIL-0D6EFD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
-
+[<img src="https://img.shields.io/badge/WEBSITE-0D6EFD?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website">](https://ghislainkpomasse.com/)
+[<img src="https://img.shields.io/badge/UPWORK-0D6EFD?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork">](https://www.upwork.com/freelancers/gkpomasse)
+[<img src="https://img.shields.io/badge/COMEUP-0D6EFD?style=for-the-badge" alt="ComeUp">](https://comeup.com/fr/@gkpomasse)
+[<img src="https://img.shields.io/badge/EMAIL-0D6EFD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">](mailto:info@ghislainkpomasse.com)
 ---
 
 ## 🚀 What I Do
