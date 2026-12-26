@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Ghislain KPOMASSE
+# Ghislain KPOMASSE - Senior Full-Stack Dev | SaaS, Node, Vue, PHP & APIs
 
 ### Senior Full-Stack Engineer | SaaS Architect | Backend & Frontend Engineering
 
