@@ -126,18 +126,6 @@ Have a SaaS idea, an existing application that needs modernization, a complex ba
 
 Let's turn your ideas into reliable software solutions.
 
-<p align="center">
-  <a href="https://ghislainkpomasse.com/">
-    <img src="https://img.shields.io/badge/Visit%20My%20Website-0D6EFD?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-  <a href="https://www.upwork.com/freelancers/~010dbe2f8bca9daf1c">
-    <img src="https://img.shields.io/badge/Hire%20Me%20on%20Upwork-0D6EFD?style=for-the-badge&logo=upwork&logoColor=white"/>
-  </a>
-  <a href="https://comeup.com/fr/@gkpomasse">
-    <img src="https://img.shields.io/badge/Find%20Me%20on%20ComeUp-0D6EFD?style=for-the-badge"/>
-  </a>
-</p>
-
 [<img src="https://img.shields.io/badge/WEBSITE-0D6EFD?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website">](https://ghislainkpomasse.com/)
 [<img src="https://img.shields.io/badge/UPWORK-0D6EFD?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork">](https://www.upwork.com/freelancers/~010dbe2f8bca9daf1c)
 [<img src="https://img.shields.io/badge/COMEUP-0D6EFD?style=for-the-badge&logo=freelancer&logoColor=white" alt="ComeUp">](https://comeup.com/fr/@gkpomasse)
